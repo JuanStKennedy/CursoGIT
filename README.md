@@ -1,1 +1,1 @@
-Este es un archivo de prueba
+Este archivo fue creado en el taller de git
